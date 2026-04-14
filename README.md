@@ -77,3 +77,38 @@ Privacy information can be found at https://privacy.microsoft.com/en-us/
 
 Microsoft and any contributors reserve all other rights, whether under their respective copyrights, patents,
 or trademarks, whether by implication, estoppel or otherwise.
+
+## Running the Application Locally
+
+To get the application running on your local machine, follow these steps:
+
+1.  **Clone the repository:**
+
+    ```bash
+    git clone https://github.com/MicrosoftDocs/mslearn-advanced-copilot.git
+    cd mslearn-advanced-copilot
+    ```
+
+2.  **Create and activate a virtual environment:**
+
+    ```bash
+    python3 -m venv venv
+    source venv/bin/activate
+    ```
+    *On Windows, use `venv\Scripts\activate`*
+
+3.  **Install the dependencies:**
+
+    ```bash
+    pip install -r requirements.txt
+    ```
+
+4.  **Run the application:**
+
+    ```bash
+    uvicorn main:app --reload
+    ```
+
+5.  **Access the application:**
+
+    Open your web browser and go to [http://127.0.0.1:8000](http://127.0.0.1:8000). The API documentation will be available at [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs).
